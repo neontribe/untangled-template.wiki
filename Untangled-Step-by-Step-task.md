@@ -8,8 +8,9 @@ They don't tell you exactly how to do it, but they help you break down a complex
 ### The Steps
 
 1. Log in to your git account
-1. Clone the <a href="https://github.com/neontribe/untangled-template" target="_blank">untangled-template repo</a> using `git clone`
-1. open project in your code editor using the terminal
+1. Clone the [untangled-template repo](https://github.com/neontribe/untangled-template)
+1. Open the project in your code editor 
+1. Install the project dependencies as described in the [untangled template README.md](https://github.com/neontribe/untangled-template)
 1. run the project in your browser from the terminal (instructions below) - you should see a white rectangle on a black background
 1. add a white circle
 1. change the background to white and the shapes to black
