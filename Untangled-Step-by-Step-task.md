@@ -7,6 +7,8 @@ They don't tell you exactly how to do it, but they help you break down a complex
 
 It doesn't matter how far you get, concentrate on having a good understanding of what you need to do and check that all of your group understands how you're solving the problems.
 
+For this task you will be mob programming with support from coaches.
+
 ### The Steps
 
 #### 1. Running the project on your local machine
