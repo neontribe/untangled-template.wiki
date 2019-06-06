@@ -5,6 +5,8 @@ Here are some steps to help you build a simple p5 sketch like the one on the fro
 
 They don't tell you exactly how to do it, but they help you break down a complex task into acheivable steps. Practice your `git skills` by doing a `git commit` after each step. 
 
+It doesn't matter how far you get, concentrate on having a good understanding of what you need to do and check that all of your group understands how you're solving the problems.
+
 ### The Steps
 
 #### Running the project on your local machine
@@ -20,30 +22,30 @@ They don't tell you exactly how to do it, but they help you break down a complex
 1. Open the project in your code editor 
 1. Make the canvas fill the screen
 1. Add a white circle of a similar size to the rectangle
-1. change the background to white and the shapes to black
-1. change the shapes to be coloured randomly when the page loads
+1. Change the background to white and the shapes to black
+1. Change the shapes to be coloured randomly when the page loads
 
 #### Adding movement
 
-1. make the circle move in a straight line
-1. make the rectangle move in a diagonal line
-1. make both shapes bounce off the edges of the screen
-1. make both shapes move randomly around the screen
+1. Make the circle move in a straight line
+1. Make the rectangle move in a diagonal line
+1. Make both shapes bounce off the edges of the screen
+1. Make both shapes move randomly around the screen
 
-#### Making Re-usable objects
+#### Re-usable objects
 
-1. remove the rectangle
-1. render 5 of circles with the same behaviour and properties as the first circle
-1. render a random number of circles
+1. Remove the rectangle
+1. Render 5 of circles with the same behaviour and properties as the first circle
+1. Render a random number of circles
 
 #### Adding extra features
 
-1. turn the circles into hexagons
-1. make the hexagons make a sound when they bounce off the screen edges
-1. make the the big hexagons make a low pitched sound and smaller ones make a high pitched sound
+1. Turn the circles into hexagons
+1. Add a sound that gets triggered when the hexagons bounce off the screen edges
+1. Make the the big hexagons make a low pitched sound and smaller ones make a high pitched sound
 
 #### Physics
 
-1. make the circles attract and/or repel each other
+1. Make the circles attract and/or repel each other
 
 
