@@ -7,8 +7,8 @@ They don't tell you exactly how to do it, but they help you break down a complex
 
 ### The Steps
 
-1. set up git account?
-1. git clone this repo
+1. Log in to your git account
+1. Clone the [untangled-template repo](https://github.com/neontribe/untangled-template) using `git clone`
 1. open project in your code editor using the terminal
 1. run the project in your browser from the terminal (instructions below) - you should see a white rectangle on a black background
 1. add a white circle
