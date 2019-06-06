@@ -9,7 +9,7 @@ It doesn't matter how far you get, concentrate on having a good understanding of
 
 ### The Steps
 
-#### Running the project on your local machine
+#### 1. Running the project on your local machine
 
 1. Log in to your git account
 1. Clone the [untangled-template repo](https://github.com/neontribe/untangled-template)
@@ -17,7 +17,7 @@ It doesn't matter how far you get, concentrate on having a good understanding of
 1. Run the project in your browser using the NPM script  
 1. you should see a white rectangle on a black background
 
-#### Some basic editing
+#### 2. Some basic editing
 
 1. Open the project in your code editor 
 1. Make the canvas fill the screen
@@ -25,26 +25,26 @@ It doesn't matter how far you get, concentrate on having a good understanding of
 1. Change the background to white and the shapes to black
 1. Change the shapes to be coloured randomly when the page loads
 
-#### Adding movement
+#### 3. Adding movement
 
 1. Make the circle move in a straight line
 1. Make the rectangle move in a diagonal line
 1. Make both shapes bounce off the edges of the screen
 1. Make both shapes move randomly around the screen
 
-#### Re-usable objects
+#### 4. Re-usable objects
 
 1. Remove the rectangle
 1. Render 5 of circles with the same behaviour and properties as the first circle
 1. Render a random number of circles
 
-#### Adding extra features
+#### 5. Adding extra features
 
 1. Turn the circles into hexagons
 1. Add a sound that gets triggered when the hexagons bounce off the screen edges
 1. Make the the big hexagons make a low pitched sound and smaller ones make a high pitched sound
 
-#### Physics
+#### 6. Physics
 
 1. Make the circles attract and/or repel each other
 
