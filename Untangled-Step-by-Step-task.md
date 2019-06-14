@@ -11,16 +11,20 @@ For this task you will be mob programming with support from coaches.
 
 ### The Steps
 
-#### 1. Running the project on your local machine
+#### 1. Git basics
 
 1. Log in to your git account
 1. Clone the [untangled-template repo](https://github.com/neontribe/untangled-template)
 1. Make a new repo on your account and change the project origin to point at it (coaches will help)
+1. Change something, make an initial commit and push to your new repo.
+
+#### 2. Running the project on your local machine
+
 1. Run the project following the instructions from [untangled template README.md](https://github.com/neontribe/untangled-template)
 1. Run the project in your browser using the NPM script  
 1. you should see a white rectangle on a black background
 
-#### 2. Some basic editing
+#### 3. Some basic editing
 
 1. Open the project in your code editor 
 1. Make the canvas fill the screen
@@ -28,26 +32,26 @@ For this task you will be mob programming with support from coaches.
 1. Change the background to white and the shapes to black
 1. Change the shapes to be coloured randomly when the page loads
 
-#### 3. Adding movement
+#### 4. Adding movement
 
 1. Make the circle move in a straight line
 1. Make the rectangle move in a diagonal line
 1. Make both shapes bounce off the edges of the screen
 1. Make both shapes move randomly around the screen
 
-#### 4. Re-usable objects
+#### 5. Re-usable objects
 
 1. Remove the rectangle
 1. Render 5 of circles with the same behaviour and properties as the first circle
 1. Render a random number of circles
 
-#### 5. Adding extra features
+#### 6. Adding extra features
 
 1. Turn the circles into hexagons
 1. Add a sound that gets triggered when the hexagons bounce off the screen edges
 1. Make the the big hexagons make a low pitched sound and smaller ones make a high pitched sound
 
-#### 6. Physics
+#### 7. Physics
 
 1. Make the hexagons attract and/or repel each other
 
