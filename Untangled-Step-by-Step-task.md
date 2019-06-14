@@ -5,7 +5,9 @@ Here are some steps to help you build a simple p5 sketch like the one on the fro
 
 They don't tell you exactly how to do it, but they help you break down a complex task into acheivable steps. Practice your git skills by committing to Git after each step. 
 
-It doesn't matter how far you get, concentrate on having a good understanding of what you need to do and check that all of your group understands how you're solving the problems.
+Don't worry about how far you get, concentrate on having a good understanding of what you need to do and check that all of your group understands how you're solving the problems.
+
+Also, remember to **have fun**, **take your time** and **don't put pressure on yourselves to get everything done**.
 
 For this task you will be mob programming with support from coaches.
 
