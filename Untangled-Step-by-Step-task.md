@@ -48,6 +48,6 @@ For this task you will be mob programming with support from coaches.
 
 #### 6. Physics
 
-1. Make the circles attract and/or repel each other
+1. Make the hexagons attract and/or repel each other
 
 
