@@ -18,7 +18,6 @@ For this task you will be mob programming with support from coaches.
 1. Log in to your git account
 1. Clone the [untangled-template repo](https://github.com/neontribe/untangled-template)
 1. Make a new repo on your account and change the project origin to point at it (coaches will help)
-1. Install the project dependencies
 1. Change something, make an initial commit and push to your new repo.
 
 #### 2. Running the project on your local machine
