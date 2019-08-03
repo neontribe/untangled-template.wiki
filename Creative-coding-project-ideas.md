@@ -46,3 +46,5 @@ Simulate the growth and social, physical or evolutionary behaviour of living thi
 
 ### Physical modelling, forces, particle systems
 Make animations that use forces to model the real world, or use sensor data to create physics simulations
+
+Example: [Casey Reas' work on creating complexity with simple rules](https://vimeo.com/22955812)
