@@ -1,14 +1,5 @@
 # Art
 
-### Musical instruments
-Build a musical instrument controlled by your body, a mobile phone or a webcam
-
-### Generative music
-Use maths to generate musical patterns and harmonies and get the computer to compose its own music
-
-### Generative text
-Feed the computer books and articles and then generate your own stories, poems, lyrics or even recipes.
-
 ### Procedural Drawing
 Using an algorithm or some other mathematics process to create generative art, e.g. a picture which is different each time it is generated.
 
@@ -16,6 +7,14 @@ Using an algorithm or some other mathematics process to create generative art, e
 
 ### Animation 2D/3D
 Drawings that move by themselves, or by interaction form a user or sensor data
+### Musical instrument
+Build a musical instrument controlled by your body, a mobile phone or a webcam
+
+### Generative music
+Use maths to generate musical patterns and harmonies and get the computer to compose its own music
+
+### Generative text
+Feed the computer books and articles and then generate your own stories, poems, lyrics or even recipes.
 
 ### Video manipulation
 Manipulate video from a webcam or your mobile in real time 
@@ -30,7 +29,7 @@ Tracking the position of a mobile device to create animation, sound or games bas
 ### Live data streams 
 Use live data from the world around you via an API to control animations, or to generate images, sounds and text. This could be from wind turbines, traffic, weather, live financial data or any other openly available live data source.
 
-### Data visualisation/sonification
+### Archive data visualisation/sonification
 Turning existing data archives into something you can see or hear
 
 **Example:** [cf.city flows](https://vimeo.com/173760057#at=26) - visualisation of the journeys people make using shared bicycles in different cities around the world.
