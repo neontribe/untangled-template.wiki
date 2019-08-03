@@ -4,7 +4,7 @@
 Tracking the position of a mobile device to create animation, sound or games based on your speed, direction, current location, proximity to a location etc.
 
 ### Live data streams - wind turbines, tides, financial data
-Use live data from the world around you to control animations, or to generate images, sounds and text
+Use live data from the world around you to control animations, or to generate images, sounds and text. This could be from wind turbines, live financial data or any other openly available live data source.
 
 ### Video tracking
 Using a webcam to track objects in the real world. These objects can then become controllers for sound, animation or an interface for a game.
