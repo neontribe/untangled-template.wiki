@@ -24,6 +24,8 @@ Feed the computer books and articles and then generate your own stories, instruc
 ### Procedural Drawing
 Using an algorithm or some other mathematics process to create generative art, e.g. a picture which is different each time it is generated.
 
+Example: https://generated.space/
+
 ### Animation 2D/3D
 Drawings that move by themselves, or by interaction form a user or sensor data
 
