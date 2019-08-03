@@ -52,3 +52,6 @@ Make animations that use physics to model real world behaviour like attraction, 
 
 Example: [Casey Reas' work on creating complexity with simple rules](https://vimeo.com/22955812)
 
+### Neural networks & machine learning
+So maybe you don't have the time to build your own, but there are plenty that you can feed information to and generate things from. 
+
