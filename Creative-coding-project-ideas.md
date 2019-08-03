@@ -3,14 +3,14 @@
 ### Geolocation
 Tracking the position of a mobile device to create animation, sound or games based on your speed, direction, current location, proximity to a location etc.
 
-### Live data streams - wind turbines, tides, financial data
+### Live data streams 
 Use live data from the world around you to control animations, or to generate images, sounds and text. This could be from wind turbines, live financial data or any other openly available live data source.
 
 ### Video tracking
 Using a webcam to track objects in the real world. These objects can then become controllers for sound, animation or an interface for a game.
 
-### Working with sensors -kinect & leap motion
-Similar to video tracking, but the Kinect and Leap can track depth and even distinguish parts of the body.
+### Working with sensors 
+Similar to video tracking, but using the Kinect and Leap to track depth and even distinguish parts of the body.
 
 
 # Sound & image
