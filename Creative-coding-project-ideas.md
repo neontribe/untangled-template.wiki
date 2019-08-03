@@ -1,3 +1,22 @@
+# Art
+
+### Sound/music/instruments
+Build a musical instrument controlled by your body, mobile phone, camera etc. or make something that generates music from an image or a data source.
+
+### Generative text
+Feed the computer books and articles and then generate your own stories, poems, lyrics or even recipes.
+
+### Procedural Drawing
+Using an algorithm or some other mathematics process to create generative art, e.g. a picture which is different each time it is generated.
+
+Example: https://generated.space/
+
+### Animation 2D/3D
+Drawings that move by themselves, or by interaction form a user or sensor data
+
+### Video manipulation
+Manipulate video from a webcam or your mobile in real time 
+---
 # Data
 
 ### Geolocation
@@ -18,26 +37,7 @@ Using a webcam to track objects in the real world. These objects could then beco
 Similar to video tracking, but using the Kinect and Leap to track depth and even distinguish parts of the body.
 
 Example: [unnamed sound sculpture](http://wearechopchop.com/%E2%80%9Cunnamed-soundsculpture%E2%80%9D/) - uses the movements of a person recorded using the Kinect to animate a virtual particle system
-
-
-# Art
-
-### Sound/music/instruments
-Build a musical instrument controlled by your body, mobile phone, camera etc. or make something that generates music from an image or a data source.
-
-### Generative text
-Feed the computer books and articles and then generate your own stories, poems, lyrics or even recipes.
-
-### Procedural Drawing
-Using an algorithm or some other mathematics process to create generative art, e.g. a picture which is different each time it is generated.
-
-Example: https://generated.space/
-
-### Animation 2D/3D
-Drawings that move by themselves, or by interaction form a user or sensor data
-
-### Video manipulation
-Manipulate video from a webcam or your mobile in real time 
+---
 
 # Nature
 
