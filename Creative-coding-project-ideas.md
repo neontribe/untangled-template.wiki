@@ -41,8 +41,8 @@ Manipulate video from a webcam or your mobile in real time
 
 # Nature
 
-### Life simulations
-Simulate the growth and behaviour of a group of living things and their interactions
+### Life simulation
+Simulate the growth and behaviour of a group of living things and their interactions or create an evolutionary model.
 
 ### Physical modelling
 Make animations that use physics to model real world behaviour like attraction, repulsion, collision. You could use sensors for users to interact with your virtual physical objects.
