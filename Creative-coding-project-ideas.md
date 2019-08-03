@@ -17,6 +17,8 @@ Using a webcam to track objects in the real world. These objects can then become
 ### Working with sensors 
 Similar to video tracking, but using the Kinect and Leap to track depth and even distinguish parts of the body.
 
+Example: [unnamed sound sculpture](http://wearechopchop.com/%E2%80%9Cunnamed-soundsculpture%E2%80%9D/) - uses the movements of a person recorded using the Kinect to animate a virtual particle system
+
 
 # Sound & image
 
