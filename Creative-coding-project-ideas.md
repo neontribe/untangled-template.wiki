@@ -1,7 +1,10 @@
 # Art
 
-### Sound/music/instruments
-Build a musical instrument controlled by your body, mobile phone, camera etc. or make something that generates music from an image or a data source.
+### Musical instruments
+Build a musical instrument controlled by your body, a mobile phone or a webcam
+
+### Generative music
+Use maths to generate musical patterns and harmonies and get the computer to compose its own music
 
 ### Generative text
 Feed the computer books and articles and then generate your own stories, poems, lyrics or even recipes.
@@ -16,6 +19,8 @@ Drawings that move by themselves, or by interaction form a user or sensor data
 
 ### Video manipulation
 Manipulate video from a webcam or your mobile in real time 
+
+
 ---
 # Data
 
@@ -37,8 +42,9 @@ Using a webcam to track objects in the real world. These objects could then beco
 Similar to video tracking, but using the Kinect and Leap to track depth and even distinguish parts of the body.
 
 Example: [unnamed sound sculpture](http://wearechopchop.com/%E2%80%9Cunnamed-soundsculpture%E2%80%9D/) - uses the movements of a person recorded using the Kinect to animate a virtual particle system
----
 
+
+---
 # Nature
 
 ### Virtual pet
