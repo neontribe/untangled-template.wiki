@@ -7,6 +7,10 @@ Using an algorithm or some other mathematics process to create generative art, e
 
 ### Animation 2D/3D
 Drawings that move by themselves, or by interaction form a user or sensor data
+
+**Example:** Sem Shimla's system [animates particles in real time](https://www.youtube.com/watch?v=HE9xg639pgY)
+
+
 ### Musical instrument
 Build a musical instrument controlled by your body, a mobile phone or a webcam
 
