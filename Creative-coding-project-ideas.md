@@ -6,7 +6,7 @@ Tracking the position of a mobile device to create animation, sound or games bas
 ### Live data streams 
 Use live data from the world around you to control animations, or to generate images, sounds and text. This could be from wind turbines, live financial data or any other openly available live data source.
 
-### Data visualisation or sonification
+### Data visualisation/sonification
 Turning data sources into something you can see or hear
 
 Example: [cf.city flows](https://vimeo.com/173760057#at=26) - visualisation of the journeys people make using shared bicycles in different cities around the world.
