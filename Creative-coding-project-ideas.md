@@ -12,7 +12,7 @@ Feed the computer books and articles and then generate your own stories, poems, 
 ### Procedural Drawing
 Using an algorithm or some other mathematics process to create generative art, e.g. a picture which is different each time it is generated.
 
-Example: https://generated.space/
+**Example:** https://generated.space/
 
 ### Animation 2D/3D
 Drawings that move by themselves, or by interaction form a user or sensor data
@@ -33,7 +33,7 @@ Use live data from the world around you via an API to control animations, or to 
 ### Data visualisation/sonification
 Turning existing data archives into something you can see or hear
 
-Example: [cf.city flows](https://vimeo.com/173760057#at=26) - visualisation of the journeys people make using shared bicycles in different cities around the world.
+**Example:** [cf.city flows](https://vimeo.com/173760057#at=26) - visualisation of the journeys people make using shared bicycles in different cities around the world.
 
 ### Video tracking
 Using a webcam to track objects in the real world. These objects could then become controllers for sound, animation or an interface for a game.
@@ -56,7 +56,7 @@ Simulate the growth and behaviour of a group of living things and their interact
 ### Physical modelling
 Make animations that use physics to model real world behaviour like attraction, repulsion, collision. You could use sensors for users to interact with your virtual physical objects.
 
-Example: [Casey Reas' work on creating complexity with simple rules](https://vimeo.com/22955812)
+**Example:** [Casey Reas' work on creating complexity with simple rules](https://vimeo.com/22955812)
 
 ### Neural networks & machine learning
 So maybe you don't have the time to build your own, but there are plenty that you can feed information to and generate things from. 
