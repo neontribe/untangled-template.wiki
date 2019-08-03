@@ -20,7 +20,7 @@ Similar to video tracking, but using the Kinect and Leap to track depth and even
 Example: [unnamed sound sculpture](http://wearechopchop.com/%E2%80%9Cunnamed-soundsculpture%E2%80%9D/) - uses the movements of a person recorded using the Kinect to animate a virtual particle system
 
 
-# Sound & image
+# Art
 
 ### Sound/music/instruments
 Build a musical instrument controlled by your body, mobile phone, camera etc. or make something that generates music from an image or a data source.
@@ -39,7 +39,7 @@ Drawings that move by themselves, or by interaction form a user or sensor data
 ### Video manipulation
 Manipulate video from a webcam or your mobile in real time 
 
-# Modelling the real world
+# Nature
 
 ### Life simulations
 Simulate the growth and behaviour of a group of living things and their interactions
