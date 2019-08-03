@@ -1,0 +1,41 @@
+# Sensors
+
+### Video tracking
+Using a webcam to track objects in the real world. These objects can then become controllers for sound, animation or an interface for a game.
+
+### Working with sensors -kinect & leap motion
+Similar to video tracking, but the Kinect and Leap can track depth and even distinguish parts of the body.
+
+# Data
+
+### Geolocation
+Tracking the position of a mobile device to create animation, sound or games based on your speed, direction, current location, proximity to a location etc.
+
+### Live data streams - wind turbines, tides, financial data
+Use live data from the world around you to control animations, or to generate images, sounds and text
+
+
+# Sound & image
+
+### Sound/music/instruments
+Build a musical instrument controlled by your body, mobile phone, camera etc. or make something that generates music procedurally
+
+### Generative text
+Feed the computer books and articles and then generate your own stories, instructions, articles, scripts etc.
+
+### Procedural Drawing
+Using an algorithm or some other mathematics process to create generative art, e.g. a picture which is different each time it is generated.
+
+### Animation 2D/3D
+Drawings that move by themselves, or by interaction form a user or sensor data
+
+### Video manipulation
+Manipulate video from a webcam or your mobile in real time 
+
+# Modelling the real world
+
+### Life simulations
+Simulate the growth and social, physical or evolutionary behaviour of living things
+
+### Physical modelling, forces, particle systems
+Make animations that use forces to model the real world, or use sensor data to create physics simulations
