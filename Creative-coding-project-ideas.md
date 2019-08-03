@@ -1,11 +1,3 @@
-# Sensors
-
-### Video tracking
-Using a webcam to track objects in the real world. These objects can then become controllers for sound, animation or an interface for a game.
-
-### Working with sensors -kinect & leap motion
-Similar to video tracking, but the Kinect and Leap can track depth and even distinguish parts of the body.
-
 # Data
 
 ### Geolocation
@@ -13,6 +5,12 @@ Tracking the position of a mobile device to create animation, sound or games bas
 
 ### Live data streams - wind turbines, tides, financial data
 Use live data from the world around you to control animations, or to generate images, sounds and text
+
+### Video tracking
+Using a webcam to track objects in the real world. These objects can then become controllers for sound, animation or an interface for a game.
+
+### Working with sensors -kinect & leap motion
+Similar to video tracking, but the Kinect and Leap can track depth and even distinguish parts of the body.
 
 
 # Sound & image
