@@ -41,13 +41,14 @@ Manipulate video from a webcam or your mobile in real time
 
 # Nature
 
+### Virtual pet
+Try to model the behaviour of one specific animal, real or imaginary
+
 ### Life simulation
 Simulate the growth and behaviour of a group of living things and their interactions or create an evolutionary model.
 
 ### Physical modelling
 Make animations that use physics to model real world behaviour like attraction, repulsion, collision. You could use sensors for users to interact with your virtual physical objects.
 
-### Virtual pet
-Try to model the behaviour of one specific animal, real or imaginary
-
 Example: [Casey Reas' work on creating complexity with simple rules](https://vimeo.com/22955812)
+
