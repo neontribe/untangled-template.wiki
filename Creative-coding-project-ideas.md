@@ -42,7 +42,9 @@ Feed the computer books and articles and then generate your own stories, poems, 
 [This](https://www.ted.com/playlists/201/art_from_data) a series of TED talks about 'Art made of data'
 
 ### Geolocation
-Tracking the position of a mobile device to create animation, sound or games based on your speed, direction, current location, proximity to a location etc. You could make a treasure hunt game, or a game where you have to find a location, like Wizards Unite, Pokemon Go, or even something like Geocaching.
+Tracking the position of a mobile device to create animation, sound or games based on your speed, direction, current location, proximity to a location etc. You could make a treasure hunt game, or a game where you have to find a location or curate a walk where sounds are triggered along the way.  
+
+**Example:** [Ray Lee's Congregation](https://www.invisible-forces.com/projects/congregation/) uses spheres with GPS tracking that guide their user to a location using sound
 
 ### Live data streams 
 Use live data from the world around you via an API to control animations, or to generate images, sounds and text. This could be from wind turbines, traffic, weather, live financial data or any other openly available live data source.
@@ -76,7 +78,9 @@ Similar to video tracking, but using the Kinect and Leap to track depth and even
 # Nature
 
 ### Virtual pet
-Try to model the behaviour of one specific animal, real or imaginary
+Try to model the behaviour of one specific animal, real or imaginary.
+
+**Example:** There are lots of tutorials and guides online, someone even [made one on codepen](https://codepen.io/anilkabobo/pen/bhJgq)
 
 ### Life simulation
 Simulate the growth and behaviour of a group of living things and their interactions or create an evolutionary model.
@@ -93,5 +97,6 @@ Make animations that use physics to model real world behaviour like attraction, 
 **Example:** Use your mobile to control [this sketch from the p5 examples](https://p5js.org/examples/mobile-shake-ball-bounce.html)
 
 ### Neural networks & machine learning
-So maybe you don't have the time to build your own, but there are plenty that you can feed information to and generate things from. 
+There are plenty of machine learning libraries that you can experiment with feeding information to and then generate things from (the p5.js generative text library works in this way). You could also try and make your own . . .
 
+**Example:** I would recommend watching Daniel Shiffman's video series about [Neural Networks(https://www.youtube.com/watch?v=XJ7HLz9VYz0) AND [TensorFlow](https://www.youtube.com/watch?v=Qt3ZABW5lD0)
