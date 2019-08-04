@@ -99,4 +99,4 @@ Make animations that use physics to model real world behaviour like attraction, 
 ### Neural networks & machine learning
 There are plenty of machine learning libraries that you can experiment with feeding information to and then generate things from (the p5.js generative text library works in this way). You could also try and make your own . . .
 
-**Example:** I would recommend watching Daniel Shiffman's video series about [Neural Networks](https://www.youtube.com/watch?v=XJ7HLz9VYz0) AND [TensorFlow](https://www.youtube.com/watch?v=Qt3ZABW5lD0)
+**Example:** I would recommend watching Daniel Shiffman's video series about [Neural Networks](https://www.youtube.com/watch?v=XJ7HLz9VYz0) and [TensorFlow](https://www.youtube.com/watch?v=Qt3ZABW5lD0)
