@@ -1,6 +1,6 @@
-Here are a few ideas of professional projects using the techniques we'll be learning about.
+Here are a few ideas of professional projects using creative coding techniques
 
-on't forget to also check out the [p5 examples](https://p5js.org/examples/) which also show you the code they were made with and a sandbox to hack them with
+Don't forget to also check out the [p5 examples](https://p5js.org/examples/) which also show you the code they were made with and a sandbox to hack them with
 
 # Art
 
