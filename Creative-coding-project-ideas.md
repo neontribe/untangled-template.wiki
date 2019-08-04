@@ -37,7 +37,7 @@ Feed the computer books and articles and then generate your own stories, poems, 
 
 ---
 # Data
-[This is a series of TED talks on Art made of Data](https://www.ted.com/playlists/201/art_from_data)
+[This](https://www.ted.com/playlists/201/art_from_data) a series of TED talks on Art made of Data
 
 ### Geolocation
 Tracking the position of a mobile device to create animation, sound or games based on your speed, direction, current location, proximity to a location etc. You could make a treasure hunt game, or a game where you have to find a location, like Wizards Unite, Pokemon Go, or even something like Geocaching.
