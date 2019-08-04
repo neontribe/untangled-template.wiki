@@ -1,3 +1,7 @@
+Here are a few ideas of professional projects using the techniques we'll be learning about.
+
+on't forget to also check out the [p5 examples](https://p5js.org/examples/) which also show you the code they were made with and a sandbox to hack them with
+
 # Art
 
 ### Procedural Drawing
@@ -5,10 +9,13 @@ Using an algorithm or some other mathematics process to create generative art, e
 
 **Example:** https://generated.space/
 
+**Example:** [Interactive example controlled by the mouse](https://www.openprocessing.org/sketch/413567)
+
 ### Animation 2D/3D
 Drawings that move by themselves, or by interaction form a user or sensor data
 
 **Example:** Sem Shimla's system [animates particles in real time](https://www.youtube.com/watch?v=HE9xg639pgY)
+ 
 
 
 ### Musical instrument
@@ -26,8 +33,6 @@ Feed the computer books and articles and then generate your own stories, poems, 
 
 **Example:** [This online poem generator](https://www.poetrygenerator.ninja)
 
-### Video manipulation
-Manipulate video from a webcam or your mobile in real time 
 
 
 ---
@@ -45,12 +50,16 @@ Turning existing data archives into something you can see or hear
 **Example:** [cf.city flows](https://vimeo.com/173760057#at=26) - visualisation of the journeys people make using shared bicycles in different cities around the world.
 
 ### Video tracking
-Using a webcam to track objects in the real world. These objects could then become controllers for sound, animation or an interface for a game.
+Using a webcam to track objects in the real world. These objects could then become controllers for an animation, sound or an interface for a game.
+
+**Example:** [Messa di Voce interactive instqllation](https://www.youtube.com/watch?time_continue=90&v=kIDlOokfHy8)
+
+**Example:** [Camera to Motion](https://www.openprocessing.org/sketch/434618)
 
 ### Working with sensors 
 Similar to video tracking, but using the Kinect and Leap to track depth and even distinguish parts of the body.
 
-Example: [unnamed sound sculpture](http://wearechopchop.com/%E2%80%9Cunnamed-soundsculpture%E2%80%9D/) - uses the movements of a person recorded using the Kinect to animate a virtual particle system
+**Example:** [unnamed sound sculpture](http://wearechopchop.com/%E2%80%9Cunnamed-soundsculpture%E2%80%9D/) - uses the movements of a person recorded using the Kinect to animate a virtual particle system
 
 
 ---
@@ -61,12 +70,15 @@ Try to model the behaviour of one specific animal, real or imaginary
 
 ### Life simulation
 Simulate the growth and behaviour of a group of living things and their interactions or create an evolutionary model.
-**Example:** This [Evolution Simulator](https://www.openprocessing.org/sketch/377698)
+
+**Example:** This [Evolution Simulator](https://www.openprocessing.org/sketch/377698) by Carey Huang
 
 ### Physical modelling
 Make animations that use physics to model real world behaviour like attraction, repulsion, collision. You could use sensors for users to interact with your virtual physical objects.
 
 **Example:** [Casey Reas' work on creating complexity with simple rules](https://vimeo.com/22955812)
+
+**Example:** Use your mobile to control [this sketch from the p5 examples](https://p5js.org/examples/mobile-shake-ball-bounce.html)
 
 ### Neural networks & machine learning
 So maybe you don't have the time to build your own, but there are plenty that you can feed information to and generate things from. 
