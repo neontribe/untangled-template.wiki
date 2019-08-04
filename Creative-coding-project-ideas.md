@@ -14,10 +14,11 @@ Drawings that move by themselves, or by interaction form a user or sensor data
 ### Musical instrument
 Build a musical instrument controlled by your body, a mobile phone or a webcam. Mobile phones have tilt sensors, light sensors and the microphone can act as a breath sensor.
 
-**Example**: [Mobile phone Ocarina and Orchestra](https://www.youtube.com/watch?v=ADEHmkL3HBg)
+**Example:** [Mobile phone Ocarina and Orchestra](https://www.youtube.com/watch?v=ADEHmkL3HBg)
 
 ### Generative music
 Use maths to generate musical patterns and harmonies and get the computer to compose its own music
+**Example:** [The Stream: A Living Composition](https://www.youtube.com/watch?v=Pp8bOuTHySE&t=)
 
 ### Generative text
 Feed the computer books and articles and then generate your own stories, poems, lyrics or even recipes.
