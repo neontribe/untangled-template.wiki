@@ -18,10 +18,13 @@ Build a musical instrument controlled by your body, a mobile phone or a webcam. 
 
 ### Generative music
 Use maths to generate musical patterns and harmonies and get the computer to compose its own music
+
 **Example:** [The Stream: A Living Composition](https://www.youtube.com/watch?v=Pp8bOuTHySE&t=)
 
 ### Generative text
 Feed the computer books and articles and then generate your own stories, poems, lyrics or even recipes.
+
+**Example:** [This online poem generator](https://www.poetrygenerator.ninja)
 
 ### Video manipulation
 Manipulate video from a webcam or your mobile in real time 
@@ -31,7 +34,7 @@ Manipulate video from a webcam or your mobile in real time
 # Data
 
 ### Geolocation
-Tracking the position of a mobile device to create animation, sound or games based on your speed, direction, current location, proximity to a location etc. YOu could make a treasure hunt game, or a game where you have to find a location, like Wizards Unite, Pokemon Go, or even something like Geocaching.
+Tracking the position of a mobile device to create animation, sound or games based on your speed, direction, current location, proximity to a location etc. You could make a treasure hunt game, or a game where you have to find a location, like Wizards Unite, Pokemon Go, or even something like Geocaching.
 
 ### Live data streams 
 Use live data from the world around you via an API to control animations, or to generate images, sounds and text. This could be from wind turbines, traffic, weather, live financial data or any other openly available live data source.
@@ -58,6 +61,7 @@ Try to model the behaviour of one specific animal, real or imaginary
 
 ### Life simulation
 Simulate the growth and behaviour of a group of living things and their interactions or create an evolutionary model.
+**Example:** This [Evolution Simulator](https://www.openprocessing.org/sketch/377698)
 
 ### Physical modelling
 Make animations that use physics to model real world behaviour like attraction, repulsion, collision. You could use sensors for users to interact with your virtual physical objects.
