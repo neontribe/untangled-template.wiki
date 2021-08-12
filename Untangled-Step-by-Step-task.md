@@ -28,7 +28,7 @@ For this task you will be mob programming with support from coaches.
 #### 3. Some basic editing
 You may want to refer to the [P5.js library docs](https://p5js.org/reference/) in order to complete these next steps
 
-This [Video from Daniel Shiffman](might be helpful)
+This [Video from Daniel Shiffman might be helpful](https://www.youtube.com/watch?v=D1ELEeIs0j8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&t)
 
 1. Open the project in your code editor 
 1. Edit the code to make the black background fill the screen
