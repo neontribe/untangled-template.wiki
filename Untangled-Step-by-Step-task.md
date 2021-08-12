@@ -47,8 +47,8 @@ This [Video from Daniel Shiffman](might be helpful)
 #### 5. Re-usable objects
 
 1. Remove the rectangle
-1. Render 5 of circles with the same behaviour and properties as the first circle
-1. Render a random number of circles
+1. Make five circles with the same behaviour and properties as the first circle
+1. Create a Circle class, so that you can make any number of circles appear.
 
 #### 6. Adding extra features
 
