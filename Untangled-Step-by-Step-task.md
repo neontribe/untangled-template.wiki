@@ -28,6 +28,8 @@ For this task you will be mob programming with support from coaches.
 #### 3. Some basic editing
 You may want to refer to the [P5.js library docs](https://p5js.org/reference/) in order to complete these next steps
 
+This [Video from Daniel Shiffman](might be helpful)
+
 1. Open the project in your code editor 
 1. Edit the code to make the black background fill the screen
 1. Add a white circle of a similar size to the rectangle
@@ -35,6 +37,7 @@ You may want to refer to the [P5.js library docs](https://p5js.org/reference/) i
 1. Change the shapes to be coloured randomly when the page loads
 
 #### 4. Adding movement
+[This example](https://p5js.org/examples/hello-p5-animation.html) from the P5.js website may give you some ideas
 
 1. Make the circle move in a straight line
 1. Make the rectangle move in a diagonal line
