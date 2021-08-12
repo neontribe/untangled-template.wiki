@@ -26,9 +26,10 @@ For this task you will be mob programming with support from coaches.
 1. A browser window should open and you should see a white rectangle on a black background
 
 #### 3. Some basic editing
+You may want to refer to the [P5.js library docs](https://p5js.org/reference/) in order to complete these next steps
 
 1. Open the project in your code editor 
-1. Make the canvas fill the screen
+1. Edit the code to make the black background fill the screen
 1. Add a white circle of a similar size to the rectangle
 1. Change the background to white and the shapes to black
 1. Change the shapes to be coloured randomly when the page loads
